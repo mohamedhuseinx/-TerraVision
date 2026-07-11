@@ -1,5 +1,9 @@
 # 🛰️ Land Type Classification Using Sentinel-2 Satellite Images
 
+**StreamLit**
+https://terravisionn.streamlit.app/
+
+
 **DEPI Project 6** — Digital Egypt Pioneers Initiative  
 Deep Neural Network (CNN) to classify land types from ESA Sentinel-2 multispectral satellite imagery.
 
